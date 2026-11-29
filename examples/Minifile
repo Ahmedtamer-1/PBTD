@@ -1,0 +1,41 @@
+# @project Mini-Make Demo Pipeline (Minifile Syntax)
+# Demonstrates Makefile-like syntax with variables and CPU-bound tasks
+
+ENV = release
+
+setup:
+    @desc Prepare build workspace
+    @cpu 20
+
+parse_schema: setup
+    @desc Generate schema types
+    @cpu 35
+
+compile_lexer: parse_schema
+    @cpu 65
+
+compile_parser: parse_schema
+    @cpu 80
+
+compile_ir: parse_schema
+    @cpu 75
+
+compile_codegen: parse_schema
+    @cpu 70
+
+run_linter: setup
+    @cpu 45
+
+link_compiler: compile_lexer compile_parser compile_ir compile_codegen
+    @desc Link compiler binary
+    @cpu 40
+
+test_unit: link_compiler
+    @cpu 50
+
+test_integration: link_compiler
+    @cpu 60
+
+all: test_unit test_integration run_linter
+    @desc Final $(ENV) verification
+    @cpu 20

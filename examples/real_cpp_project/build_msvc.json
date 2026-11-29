@@ -1,0 +1,212 @@
+{
+  "project": "Real 18-Module C++20 Build (MSVC)",
+  "tasks": [
+    {
+      "name": "prepare_out_dir",
+      "description": "Create build output directory",
+      "workload_type": "command",
+      "command": "if not exist examples\\real_cpp_project\\build_out mkdir examples\\real_cpp_project\\build_out",
+      "deps": [],
+      "estimated_ms": 15
+    },
+    {
+      "name": "compile_mod_01",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_01.cpp /Foexamples\\real_cpp_project\\build_out\\mod_01.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_02",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_02.cpp /Foexamples\\real_cpp_project\\build_out\\mod_02.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_03",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_03.cpp /Foexamples\\real_cpp_project\\build_out\\mod_03.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_04",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_04.cpp /Foexamples\\real_cpp_project\\build_out\\mod_04.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_05",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_05.cpp /Foexamples\\real_cpp_project\\build_out\\mod_05.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_06",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_06.cpp /Foexamples\\real_cpp_project\\build_out\\mod_06.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_07",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_07.cpp /Foexamples\\real_cpp_project\\build_out\\mod_07.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_08",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_08.cpp /Foexamples\\real_cpp_project\\build_out\\mod_08.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_09",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_09.cpp /Foexamples\\real_cpp_project\\build_out\\mod_09.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_10",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_10.cpp /Foexamples\\real_cpp_project\\build_out\\mod_10.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_11",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_11.cpp /Foexamples\\real_cpp_project\\build_out\\mod_11.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_12",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_12.cpp /Foexamples\\real_cpp_project\\build_out\\mod_12.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_13",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_13.cpp /Foexamples\\real_cpp_project\\build_out\\mod_13.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_14",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_14.cpp /Foexamples\\real_cpp_project\\build_out\\mod_14.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_15",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_15.cpp /Foexamples\\real_cpp_project\\build_out\\mod_15.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_mod_16",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\mod_16.cpp /Foexamples\\real_cpp_project\\build_out\\mod_16.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 220
+    },
+    {
+      "name": "compile_aggregator",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\aggregator.cpp /Foexamples\\real_cpp_project\\build_out\\aggregator.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 180
+    },
+    {
+      "name": "compile_main",
+      "workload_type": "command",
+      "command": "cl /nologo /std:c++20 /O2 /EHsc /c /Iexamples\\real_cpp_project\\include examples\\real_cpp_project\\src\\main.cpp /Foexamples\\real_cpp_project\\build_out\\main.obj",
+      "deps": [
+        "prepare_out_dir"
+      ],
+      "estimated_ms": 180
+    },
+    {
+      "name": "link_demo_app",
+      "description": "Link all compiled object files into executable",
+      "workload_type": "command",
+      "command": "link /nologo /OUT:examples\\real_cpp_project\\build_out\\demo_app.exe examples\\real_cpp_project\\build_out\\mod_01.obj examples\\real_cpp_project\\build_out\\mod_02.obj examples\\real_cpp_project\\build_out\\mod_03.obj examples\\real_cpp_project\\build_out\\mod_04.obj examples\\real_cpp_project\\build_out\\mod_05.obj examples\\real_cpp_project\\build_out\\mod_06.obj examples\\real_cpp_project\\build_out\\mod_07.obj examples\\real_cpp_project\\build_out\\mod_08.obj examples\\real_cpp_project\\build_out\\mod_09.obj examples\\real_cpp_project\\build_out\\mod_10.obj examples\\real_cpp_project\\build_out\\mod_11.obj examples\\real_cpp_project\\build_out\\mod_12.obj examples\\real_cpp_project\\build_out\\mod_13.obj examples\\real_cpp_project\\build_out\\mod_14.obj examples\\real_cpp_project\\build_out\\mod_15.obj examples\\real_cpp_project\\build_out\\mod_16.obj examples\\real_cpp_project\\build_out\\aggregator.obj examples\\real_cpp_project\\build_out\\main.obj",
+      "deps": [
+        "compile_mod_01",
+        "compile_mod_02",
+        "compile_mod_03",
+        "compile_mod_04",
+        "compile_mod_05",
+        "compile_mod_06",
+        "compile_mod_07",
+        "compile_mod_08",
+        "compile_mod_09",
+        "compile_mod_10",
+        "compile_mod_11",
+        "compile_mod_12",
+        "compile_mod_13",
+        "compile_mod_14",
+        "compile_mod_15",
+        "compile_mod_16",
+        "compile_aggregator",
+        "compile_main"
+      ],
+      "estimated_ms": 120
+    },
+    {
+      "name": "run_smoke_test",
+      "description": "Execute compiled binary to verify build output",
+      "workload_type": "command",
+      "command": "examples\\real_cpp_project\\build_out\\demo_app.exe",
+      "deps": [
+        "link_demo_app"
+      ],
+      "estimated_ms": 30
+    }
+  ]
+}

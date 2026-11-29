@@ -1,0 +1,32 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# Compiled binaries & object files
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.lib
+*.a
+*.so
+*.dll
+
+# Temporary benchmark/test artifacts
+examples/real_cpp_project/build_out/
+*.dot
+trace*.json
+report*.json
+
+# IDE / OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

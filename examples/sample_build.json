@@ -1,0 +1,89 @@
+{
+  "project": "Sample CI/CD Build Pipeline (JSON)",
+  "tasks": [
+    {
+      "name": "fetch_deps",
+      "description": "Resolve third-party dependencies",
+      "workload_type": "cpu",
+      "workload_ms": 25,
+      "deps": []
+    },
+    {
+      "name": "codegen_proto",
+      "description": "Generate protobuf headers",
+      "workload_type": "cpu",
+      "workload_ms": 40,
+      "deps": ["fetch_deps"]
+    },
+    {
+      "name": "compile_core",
+      "description": "Compile core runtime module",
+      "workload_type": "cpu",
+      "workload_ms": 90,
+      "deps": ["codegen_proto"]
+    },
+    {
+      "name": "compile_net",
+      "description": "Compile networking module",
+      "workload_type": "cpu",
+      "workload_ms": 75,
+      "deps": ["codegen_proto"]
+    },
+    {
+      "name": "compile_storage",
+      "description": "Compile storage engine",
+      "workload_type": "cpu",
+      "workload_ms": 85,
+      "deps": ["codegen_proto"]
+    },
+    {
+      "name": "compile_ui",
+      "description": "Compile UI components",
+      "workload_type": "cpu",
+      "workload_ms": 65,
+      "deps": ["fetch_deps"]
+    },
+    {
+      "name": "lint_static",
+      "description": "Run static analysis & linter",
+      "workload_type": "cpu",
+      "workload_ms": 50,
+      "deps": ["fetch_deps"]
+    },
+    {
+      "name": "bundle_assets",
+      "description": "Minify and bundle frontend assets",
+      "workload_type": "cpu",
+      "workload_ms": 60,
+      "deps": ["compile_ui"]
+    },
+    {
+      "name": "link_backend",
+      "description": "Link backend server executable",
+      "workload_type": "cpu",
+      "workload_ms": 45,
+      "deps": ["compile_core", "compile_net", "compile_storage"]
+    },
+    {
+      "name": "unit_tests_core",
+      "description": "Execute core unit tests",
+      "workload_type": "cpu",
+      "workload_ms": 55,
+      "deps": ["link_backend"]
+    },
+    {
+      "name": "unit_tests_net",
+      "description": "Execute network unit tests",
+      "workload_type": "cpu",
+      "workload_ms": 50,
+      "deps": ["link_backend"]
+    },
+    {
+      "name": "package_release",
+      "description": "Assemble final release archive",
+      "workload_type": "cpu",
+      "workload_ms": 30,
+      "deps": ["unit_tests_core", "unit_tests_net", "bundle_assets", "lint_static"]
+    }
+  ]
+}

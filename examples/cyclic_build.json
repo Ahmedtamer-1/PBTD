@@ -1,0 +1,35 @@
+{
+  "project": "Invalid Cyclic Dependency Demo",
+  "tasks": [
+    {
+      "name": "init",
+      "workload_type": "sleep",
+      "workload_ms": 10,
+      "deps": []
+    },
+    {
+      "name": "module_alpha",
+      "workload_type": "sleep",
+      "workload_ms": 10,
+      "deps": ["init", "module_gamma"]
+    },
+    {
+      "name": "module_beta",
+      "workload_type": "sleep",
+      "workload_ms": 10,
+      "deps": ["module_alpha"]
+    },
+    {
+      "name": "module_gamma",
+      "workload_type": "sleep",
+      "workload_ms": 10,
+      "deps": ["module_beta"]
+    },
+    {
+      "name": "link_all",
+      "workload_type": "sleep",
+      "workload_ms": 10,
+      "deps": ["module_gamma"]
+    }
+  ]
+}

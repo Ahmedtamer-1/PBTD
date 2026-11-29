@@ -1,0 +1,14 @@
+{"traceEvents": [
+  {"name": "fetch_deps", "cat": "task", "ph": "X", "pid": 1, "tid": 0, "ts": 1198.5, "dur": 23646.5},
+  {"name": "codegen_proto", "cat": "task", "ph": "X", "pid": 1, "tid": 0, "ts": 24871.4, "dur": 42958.1},
+  {"name": "compile_core", "cat": "task", "ph": "X", "pid": 1, "tid": 0, "ts": 67841.4, "dur": 96277.9},
+  {"name": "compile_net", "cat": "task", "ph": "X", "pid": 1, "tid": 2, "ts": 78257.5, "dur": 79752.4},
+  {"name": "compile_storage", "cat": "task", "ph": "X", "pid": 1, "tid": 1, "ts": 67848.7, "dur": 90661.9},
+  {"name": "compile_ui", "cat": "task", "ph": "X", "pid": 1, "tid": 3, "ts": 24873.8, "dur": 67153.6},
+  {"name": "lint_static", "cat": "task", "ph": "X", "pid": 1, "tid": 2, "ts": 24876.3, "dur": 53378.8},
+  {"name": "bundle_assets", "cat": "task", "ph": "X", "pid": 1, "tid": 3, "ts": 92032.8, "dur": 65946.1},
+  {"name": "link_backend", "cat": "task", "ph": "X", "pid": 1, "tid": 0, "ts": 164133.1, "dur": 43004.7},
+  {"name": "unit_tests_core", "cat": "task", "ph": "X", "pid": 1, "tid": 0, "ts": 207162.3, "dur": 57260.8},
+  {"name": "unit_tests_net", "cat": "task", "ph": "X", "pid": 1, "tid": 1, "ts": 207166.4, "dur": 52661.7},
+  {"name": "package_release", "cat": "task", "ph": "X", "pid": 1, "tid": 0, "ts": 264434.9, "dur": 30329.4}
+]}
